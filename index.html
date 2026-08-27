@@ -284,6 +284,16 @@ details.acc summary{
   align-items:center;
 }
 details.acc summary::-webkit-details-marker{display:none;}
+details.acc summary span{
+  font-family:'Space Mono', monospace;
+  font-size:11.5px;
+  font-weight:400;
+  color:var(--slate);
+  margin-left:auto;
+  margin-right:14px;
+}
+details.acc .acc-body table{margin:0;}
+details.acc .acc-body table th{background:var(--cyan-soft);}
 details.acc summary:after{
   content:"+";
   font-family:'Space Mono', monospace;
@@ -355,7 +365,7 @@ footer{
   </div>
 
   <div class="hero-main">
-    <h1>🏝️ Maldives</h1>
+    <h1>🇲🇻 Maldives</h1>
     <div class="hero-sub">Selling Guide</div>
     <div class="hero-tagline">Everything consultants need to sell the Maldives with confidence, from getting there to choosing the right atoll, villa and transfer for every client.</div>
     <div class="stat-pills">
@@ -473,34 +483,122 @@ footer{
   <div class="card" id="where-to-stay">
     <div class="section-title"><div class="section-badge">05</div><h2>Where to Stay</h2></div>
     <p>Collection Hotels are our preferred contracted resorts and should always be offered first, rates through the Collection are generally cheaper than booking via Hummingbird. Non-collection hotels can be booked via Hummingbird with manager approval, each consultant needs their own login.</p>
-    <table>
-      <caption>Maldives Collection</caption>
-      <tr><th>Rating</th><th>Supplier</th><th>Hotel</th><th>Location</th><th>Transfer</th></tr>
-      <tr><td>4*</td><td>Cinnamon Hotels</td><td>Cinnamon Dhonveli Maldives</td><td>North Male Atoll</td><td>Speedboat</td></tr>
-      <tr><td>4*</td><td>Cinnamon Hotels</td><td>Cinnamon Hakuraa Huraa</td><td>Meemu Atoll</td><td>Seaplane or Speedboat</td></tr>
-      <tr><td>4*</td><td>Cinnamon Hotels</td><td>Ellaidhoo Maldives by Cinnamon</td><td>North Ari Atoll</td><td>Seaplane or Speedboat</td></tr>
-      <tr><td>5*</td><td>Cinnamon Hotels</td><td>Cinnamon Velifushi Maldives</td><td>Vaavu Atoll</td><td>Seaplane or Speedboat</td></tr>
-      <tr><td>4*</td><td>Adaaran</td><td>Adaaran Select Hudhuranfushi</td><td>North Male Atoll</td><td>Speedboat</td></tr>
-      <tr><td>4*</td><td>Adaaran</td><td>Adaaran Select Meedhupparu</td><td>Raa Atoll</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
-      <tr><td>3*</td><td>Adaaran</td><td>Adaaran Club Rannalhi</td><td>South Male Atoll</td><td>Speedboat</td></tr>
-      <tr><td>5*</td><td>Adaaran</td><td>Adaaran Prestige Vadoo</td><td>South Male Atoll</td><td>Speedboat</td></tr>
-      <tr><td>5*</td><td>Adaaran</td><td>Heritance Aarah</td><td>Raa Atoll</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
-      <tr><td>4*</td><td>Plan Resorts</td><td>Sandies Bathala</td><td>North Ari Atoll</td><td>Seaplane</td></tr>
-      <tr><td>5*</td><td>Plan Resorts</td><td>Diamonds Thudufushi</td><td>South Ari Atoll</td><td>Seaplane</td></tr>
-      <tr><td>5*</td><td>Plan Resorts</td><td>Diamonds Athuruga</td><td>South Ari Atoll</td><td>Seaplane</td></tr>
-      <tr><td>5*+</td><td>Emerald Maldives</td><td>Emerald Maldives Resort &amp; Spa</td><td>Raa Atoll</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
-      <tr><td>4*</td><td>Sun Siyam Resorts</td><td>Sun Siyam Olhuveli Beach &amp; Spa</td><td>South Male Atoll</td><td>Speedboat</td></tr>
-      <tr><td>5*</td><td>Sun Siyam Resorts</td><td>Sun Siyam Vilu Reef</td><td>South Nilandhe (Dhaalu) Atoll</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
-      <tr><td>5*</td><td>Sun Siyam Resorts</td><td>Sun Siyam Iru Fushi</td><td>Noonu Atoll</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
-      <tr><td>&nbsp;</td><td>Sun Siyam Resorts</td><td>Sun Siyam Iru Veli</td><td>South Nilandhe (Dhaalu) Atoll</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
-      <tr><td>5*</td><td>Sun Siyam Resorts</td><td>Siyam World</td><td>Noonu Atoll</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
-      <tr><td>4*</td><td>Riu Hotels</td><td>Riu Atoll</td><td>Dhaalu Atoll</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
-      <tr><td>5*</td><td>Riu Hotels</td><td>Riu Palace</td><td>Dhaalu Atoll</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
-      <tr><td>5*</td><td>Lily Hotels</td><td>Lily Beach Resort &amp; Spa</td><td>South Ari Atoll</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
-      <tr><td>5*</td><td>Lily Hotels</td><td>Hideaway Beach Resort</td><td>Haa Alifu Atoll</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
-      <tr><td>5*</td><td>Brennia Kottefaru</td><td>Brennia Kottefaru</td><td>Raa Atoll</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
-    </table>
-    <p class="hint">The South Nilandhe Atoll is also known as the Dhaalu Atoll, both names appear in supplier contracts.</p>
+    <p class="hint">Grouped by atoll, tap to see each resort's rating, supplier and transfer type. Keeping split-stay resorts in the same atoll means a speedboat transfer instead of losing a day back through Male.</p>
+
+    <details class="acc" open>
+      <summary>North Male Atoll <span>2 resorts</span></summary>
+      <div class="acc-body">
+        <table>
+          <tr><th>Rating</th><th>Hotel</th><th>Supplier</th><th>Transfer</th></tr>
+          <tr><td>4 Star</td><td>Cinnamon Dhonveli Maldives</td><td>Cinnamon Hotels</td><td>Speedboat</td></tr>
+          <tr><td>4 Star</td><td>Adaaran Select Hudhuranfushi</td><td>Adaaran</td><td>Speedboat</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="acc">
+      <summary>South Male Atoll <span>3 resorts</span></summary>
+      <div class="acc-body">
+        <table>
+          <tr><th>Rating</th><th>Hotel</th><th>Supplier</th><th>Transfer</th></tr>
+          <tr><td>3 Star</td><td>Adaaran Club Rannalhi</td><td>Adaaran</td><td>Speedboat</td></tr>
+          <tr><td>5 Star</td><td>Adaaran Prestige Vadoo</td><td>Adaaran</td><td>Speedboat</td></tr>
+          <tr><td>4 Star</td><td>Sun Siyam Olhuveli Beach &amp; Spa</td><td>Sun Siyam Resorts</td><td>Speedboat</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="acc">
+      <summary>Vaavu Atoll <span>1 resort</span></summary>
+      <div class="acc-body">
+        <table>
+          <tr><th>Rating</th><th>Hotel</th><th>Supplier</th><th>Transfer</th></tr>
+          <tr><td>5 Star</td><td>Cinnamon Velifushi Maldives</td><td>Cinnamon Hotels</td><td>Seaplane or Speedboat</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="acc">
+      <summary>Meemu Atoll <span>1 resort</span></summary>
+      <div class="acc-body">
+        <table>
+          <tr><th>Rating</th><th>Hotel</th><th>Supplier</th><th>Transfer</th></tr>
+          <tr><td>4 Star</td><td>Cinnamon Hakuraa Huraa</td><td>Cinnamon Hotels</td><td>Seaplane or Speedboat</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="acc">
+      <summary>North Ari Atoll <span>2 resorts</span></summary>
+      <div class="acc-body">
+        <table>
+          <tr><th>Rating</th><th>Hotel</th><th>Supplier</th><th>Transfer</th></tr>
+          <tr><td>4 Star</td><td>Ellaidhoo Maldives by Cinnamon</td><td>Cinnamon Hotels</td><td>Seaplane or Speedboat</td></tr>
+          <tr><td>4 Star</td><td>Sandies Bathala</td><td>Plan Resorts</td><td>Seaplane</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="acc">
+      <summary>South Ari Atoll <span>3 resorts</span></summary>
+      <div class="acc-body">
+        <table>
+          <tr><th>Rating</th><th>Hotel</th><th>Supplier</th><th>Transfer</th></tr>
+          <tr><td>5 Star</td><td>Diamonds Thudufushi</td><td>Plan Resorts</td><td>Seaplane</td></tr>
+          <tr><td>5 Star</td><td>Diamonds Athuruga</td><td>Plan Resorts</td><td>Seaplane</td></tr>
+          <tr><td>5 Star</td><td>Lily Beach Resort &amp; Spa</td><td>Lily Hotels</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
+        </table>
+        <p class="hint">Good chance of whale shark sightings, worth flagging to diving-focused clients.</p>
+      </div>
+    </details>
+
+    <details class="acc">
+      <summary>Raa Atoll <span>4 resorts</span></summary>
+      <div class="acc-body">
+        <table>
+          <tr><th>Rating</th><th>Hotel</th><th>Supplier</th><th>Transfer</th></tr>
+          <tr><td>4 Star</td><td>Adaaran Select Meedhupparu</td><td>Adaaran</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
+          <tr><td>5 Star</td><td>Heritance Aarah</td><td>Adaaran</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
+          <tr><td>5 Star Deluxe</td><td>Emerald Maldives Resort &amp; Spa</td><td>Emerald Maldives</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
+          <tr><td>5 Star</td><td>Brennia Kottefaru</td><td>Brennia Kottefaru</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="acc">
+      <summary>Noonu Atoll <span>2 resorts</span></summary>
+      <div class="acc-body">
+        <table>
+          <tr><th>Rating</th><th>Hotel</th><th>Supplier</th><th>Transfer</th></tr>
+          <tr><td>5 Star</td><td>Sun Siyam Iru Fushi</td><td>Sun Siyam Resorts</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
+          <tr><td>5 Star</td><td>Siyam World</td><td>Sun Siyam Resorts</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details class="acc">
+      <summary>Dhaalu Atoll (South Nilandhe) <span>4 resorts</span></summary>
+      <div class="acc-body">
+        <table>
+          <tr><th>Rating</th><th>Hotel</th><th>Supplier</th><th>Transfer</th></tr>
+          <tr><td>5 Star</td><td>Sun Siyam Vilu Reef</td><td>Sun Siyam Resorts</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
+          <tr><td>&nbsp;</td><td>Sun Siyam Iru Veli</td><td>Sun Siyam Resorts</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
+          <tr><td>4 Star</td><td>Riu Atoll</td><td>Riu Hotels</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
+          <tr><td>5 Star</td><td>Riu Palace</td><td>Riu Hotels</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
+        </table>
+        <p class="hint">Also known as the South Nilandhe Atoll, both names appear in supplier contracts. Four resorts here, a strong option for split stays within one atoll.</p>
+      </div>
+    </details>
+
+    <details class="acc">
+      <summary>Haa Alifu Atoll <span>1 resort</span></summary>
+      <div class="acc-body">
+        <table>
+          <tr><th>Rating</th><th>Hotel</th><th>Supplier</th><th>Transfer</th></tr>
+          <tr><td>5 Star</td><td>Hideaway Beach Resort</td><td>Lily Hotels</td><td>Seaplane or Domestic Flight + Speedboat</td></tr>
+        </table>
+      </div>
+    </details>
   </div>
 
   <div class="card" id="booking-notes">
